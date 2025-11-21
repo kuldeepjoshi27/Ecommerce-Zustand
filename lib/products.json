@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Noise ColorFit Smartwatch",
+    "price": 1999,
+    "image": "/smartwatch.jfif"
+  },
+  {
+    "id": 2,
+    "title": "Nike Revolution Running Shoes",
+    "price": 4999,
+    "image": "/nike-shoe.jfif"
+  },
+  {
+    "id": 3,
+    "title": "Sony WH-1000XM4 Headphones",
+    "price": 2999,
+    "image": "/headphone.jfif"
+  },
+  {
+    "id": 4,
+    "title": "Apple AirPods 2nd Gen",
+    "price": 8999,
+    "image": "/airpods.jfif"
+  },
+  {
+    "id": 5,
+    "title": "Puma Sports T-Shirt",
+    "price": 1299,
+    "image": "/tshirt.jfif"
+  }
+]
